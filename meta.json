@@ -1,0 +1,25 @@
+{
+ "scope": "flow",
+ "app": "AI Vocal Remover - unMix",
+ "app_store_id": "1602757597",
+ "today": {"text": "every install opens the same Home and the same Processing setup, and the free part stops at short clips", "source": "audit_frames"},
+ "prices": {"weekly": "$1.49", "monthly": "$3.49", "yearly": "$41.99", "pack": "100 premium credits $5.99", "trial": "none", "source": "US App Store In-App Purchases list"},
+ "asks": [],
+ "paywall": {"headline": "Sing the whole song. Then every song.", "uses_answers": true},
+ "rebuild": "one question per audience preselects the split, the first 3:00 of their own song splits free in the Mixer, and the paywall opens on the 3:00 line",
+ "flows": [
+  {"channel": "App Store page · karaoke singers", "headline": "Which voices should go?", "paywall_opens_on": "their karaoke version, 3:00 of 4:02", "note": "weekly first, the year as $0.81 a week"},
+  {"channel": "App Store page · musicians & producers", "headline": "Which part do you play?", "paywall_opens_on": "their part muted in the Mixer", "note": "★4.6 and two musicians’ reviews on the paywall"},
+  {"channel": "App Store page · creators", "headline": "What are you making?", "paywall_opens_on": "a clean voice track with Denoise on", "note": "Free and Premium in one table, the month first"}
+ ],
+ "ideas": [
+  {"n": 1, "title": "Ask at the 3-minute line, on their own song", "screen": "First win", "outcome": "purchases +10–20%"},
+  {"n": 2, "title": "One question picks the split", "screen": "One question", "outcome": "purchases +5–15%"},
+  {"n": 3, "title": "Your reviews where they decide", "screen": "Paywall", "outcome": "purchases +5–10%"},
+  {"n": 4, "title": "Make the year the better deal", "screen": "Paywall", "outcome": "ARPU +5–15%"},
+  {"n": 5, "title": "If they close, pay as you go", "screen": "If they close", "outcome": "purchases +3–8%"}
+ ],
+ "finding": "$41.99 a year costs $0.11 more than twelve months at $3.49 ($41.88)",
+ "ads": "none found: Atlas, the Meta Ad Library and Apple Ads show no unMix ads; the three phones follow audiences from the App Store description",
+ "languages": ["en", "hi"]
+}
